@@ -1,4 +1,4 @@
-# Hilti system and data flow
+<img width="3504" height="2546" alt="Hilti system and data flow" src="https://github.com/user-attachments/assets/fea986b2-8dea-48fc-a404-a4f4166435fc" /># Hilti system and data flow
 
 A study of how Hilti's main IT systems most likely work together, and what data moves between them.
 
@@ -10,7 +10,8 @@ A study of how Hilti's main IT systems most likely work together, and what data 
 > - Some links are my own inference and may be wrong. Please do not treat this as a description of Hilti's actual systems or security.
 > - Product names and trademarks belong to their owners.
 
-![Hilti system and data flow](hilti-system-data-flow.png)
+![Hilti system and data flow]<img width="3504" height="2546" alt="Hilti system and data flow" src="https://github.com/user-attachments/assets/5ec155a2-9eda-4848-bc2e-0b9f024c3acf" />
+
 
 ## The short version
 
