@@ -1,5 +1,3 @@
-<img width="3504" height="2546" alt="Hilti system and data flow" src="https://github.com/user-attachments/assets/fea986b2-8dea-48fc-a404-a4f4166435fc" /># Hilti system and data flow
-
 A study of how Hilti's main IT systems most likely work together, and what data moves between them.
 
 > [!IMPORTANT]
